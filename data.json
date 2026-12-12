@@ -1,0 +1,17 @@
+{
+  "users": [],
+  "categories": [],
+  "products": [],
+  "tickets": [],
+  "promos": [],
+  "orders": [],
+  "seq": {
+    "user": 1,
+    "category": 1,
+    "product": 1,
+    "ticket": 1,
+    "promo": 1,
+    "order": 1
+  },
+  "updatedAt": "2026-12-12T14:56:05Z"
+}
